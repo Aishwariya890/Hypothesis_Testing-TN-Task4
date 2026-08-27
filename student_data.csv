@@ -1,0 +1,51 @@
+Student_ID,Test_Preparation,Exam_Score
+S001,Completed,82
+S002,Completed,88
+S003,Completed,91
+S004,Completed,76
+S005,Completed,85
+S006,Completed,90
+S007,Completed,79
+S008,Completed,87
+S009,Completed,93
+S010,Completed,81
+S011,Completed,89
+S012,Completed,84
+S013,Completed,92
+S014,Completed,86
+S015,Completed,78
+S016,Completed,95
+S017,Completed,83
+S018,Completed,88
+S019,Completed,91
+S020,Completed,85
+S021,Completed,80
+S022,Completed,94
+S023,Completed,87
+S024,Completed,89
+S025,Completed,82
+S026,Not Completed,68
+S027,Not Completed,72
+S028,Not Completed,65
+S029,Not Completed,74
+S030,Not Completed,70
+S031,Not Completed,63
+S032,Not Completed,77
+S033,Not Completed,69
+S034,Not Completed,71
+S035,Not Completed,66
+S036,Not Completed,73
+S037,Not Completed,68
+S038,Not Completed,75
+S039,Not Completed,64
+S040,Not Completed,70
+S041,Not Completed,67
+S042,Not Completed,76
+S043,Not Completed,62
+S044,Not Completed,71
+S045,Not Completed,69
+S046,Not Completed,74
+S047,Not Completed,66
+S048,Not Completed,72
+S049,Not Completed,68
+S050,Not Completed,65
